@@ -36,6 +36,19 @@
     "tags": ["tool", "python", "django", "drf", "production"]
   },
   {
+    "id": "nfl-model",
+    "name": "Football Predictor (NFL & NCAA)",
+    "slug": "nfl-predictor.mjt.pub",
+    "description": "Interactive NFL and college football predictors using Bayesian team-strength models and Monte Carlo simulations. Explore game predictions, power rankings, and playoff probabilities, and see how hypothetical game outcomes reshape the season.",
+    "buttons": {
+      "View NFL": "https://nfl-predictor.mjt.pub/",
+      "View College": "https://ncaaf-predictor.mjt.pub/"
+    },
+    "screenshot": "nfl-model.png",
+    "established": "November 2026",
+    "tags": ["webapp", "python", "frontend", "static-site", "prototype"]
+  },
+  {
     "id": "childrens-liturgy",
     "name": "Children's Liturgy Guides",
     "slug": "childrensliturgy.org",
@@ -72,6 +85,19 @@
     "tags": ["tool", "ai", "prototype"]
   },
   {
+    "id": "storytime",
+    "name": "Monthly Bedtime Serial",
+    "slug": "storytime.mjt.pub",
+    "description": "Fully automated bedtime stories. A ~12-minute chapter is written to BedtimeSerial.com daily and published as a podcast with Kokoro TTS. New concepts, characters, and plots every 30 days.",
+    "buttons": {
+      "View Site": "https://bedtimeserial.com",
+      "Spotify": "https://open.spotify.com/show/033nQqCvavyOJzv5zQZG4s"
+    },
+    "screenshot": "storytime.png",
+    "established": "August 2025",
+    "tags": ["content-generator", "ai", "python", "static-site", "production"]
+  },
+  {
     "id": "mjt-analytics",
     "name": "MJT Analytics",
     "slug": "analytics.mjt.pub",
@@ -95,32 +121,6 @@
     "screenshot": "mjt-projects.png",
     "established": "December 2025",
     "tags": ["frontend", "static-site", "production"]
-  },
-  {
-    "id": "storytime",
-    "name": "Monthly Bedtime Serial",
-    "slug": "storytime.mjt.pub",
-    "description": "Fully automated bedtime stories. A ~12-minute chapter is written to BedtimeSerial.com daily and published as a podcast with Kokoro TTS. New concepts, characters, and plots every 30 days.",
-    "buttons": {
-      "View Site": "https://bedtimeserial.com",
-      "Spotify": "https://open.spotify.com/show/033nQqCvavyOJzv5zQZG4s"
-    },
-    "screenshot": "storytime.png",
-    "established": "August 2025",
-    "tags": ["content-generator", "ai", "python", "static-site", "production"]
-  },
-    {
-    "id": "nfl-model",
-    "name": "NFL Playoff Predictor",
-    "slug": "nfl-predictor.mjt.pub",
-    "description": "A deliberately simple NFL playoff predictor using a Bayesian team-strength model, Monte Carlo season simulations, and real tiebreaker rules. Force the result of any remaining game and see the playoff picture update instantly.",
-    "buttons": {
-      "View Site": "https://nfl-predictor.mjt.pub/",
-      "Methodology": "https://nfl-predictor.mjt.pub/how-it-works.html"
-    },
-    "screenshot": "nfl-model.png",
-    "established": "November 2026",
-    "tags": ["webapp", "python", "frontend", "static-site", "prototype"]
   },
   {
     "id": "chronicles-of-avalon",
